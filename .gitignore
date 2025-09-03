@@ -1,0 +1,53 @@
+# Compiled binaries
+hello-world
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Debug files
+*.pdb
+*.dSYM/
+*.su
+*.idb
+
+# Static analysis files
+*.plist
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Build directories (if using)
+build/
+dist/
+obj/
+
+# Package managers (if using in future)
+node_modules/
+*.tgz
+
+# Docker (optional)
+.dockerignore
+
+# IDE specific
+*.code-workspace
